@@ -1,0 +1,19 @@
+{
+  "name": "@hekystyle/ts-expect-error",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/jscodeshift": "17.3.0",
+    "@types/ramda": "0.31.1",
+    "jscodeshift": "17.3.0",
+    "prettier": "3.6.2",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "ramda": "^0.1.0"
+  },
+  "peerDependencies": {
+    "typescript": ">=4.0.0"
+  }
+}
